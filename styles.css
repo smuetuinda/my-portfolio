@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
-
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
 /* ── Reset & Base ─────────────────────────────── */
 *,
 *::before,
@@ -28,7 +28,7 @@ html {
 }
 
 body {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Poppins", "DM Sans", sans-serif;
   background: var(--bg);
   color: var(--text);
   display: flex;
@@ -156,7 +156,7 @@ body::-webkit-scrollbar-thumb {
 }
 
 .home-content h1 {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Poppins", serif;
   font-size: 64px;
   font-weight: 700;
   line-height: 1.1;
@@ -536,6 +536,7 @@ body::-webkit-scrollbar-thumb {
   margin-bottom: 24px;
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
 }
 
@@ -756,9 +757,13 @@ body::-webkit-scrollbar-thumb {
   background: #25d366;
 }
 
+.social-icons a.chess {
+  background: #4a7c59;
+}
+
 .social-icons a:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
   opacity: 0.92;
 }
 
